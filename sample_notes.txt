@@ -1,0 +1,37 @@
+=== BINARY SEARCH ===
+Binary search is an efficient algorithm for finding a target value in a sorted array.
+It works by repeatedly dividing the search space in half.
+Time Complexity: O(log n) - very fast even for large datasets
+Space Complexity: O(1) - uses constant space
+Prerequisite: Array must be sorted
+Example: Searching for number 5 in [1,2,3,4,5,6,7,8]
+Step 1: Check middle element (4)
+Step 2: 5 > 4, so search right half
+Step 3: Check middle of right half (7)
+Step 4: 5 < 7, so search left half
+Step 5: Found 5!
+Binary search is much faster than linear search.
+
+=== LINEAR SEARCH ===
+Linear search is the simplest search algorithm.
+It checks every element in the array one by one.
+Time Complexity: O(n) - slow for large datasets
+Space Complexity: O(1)
+Advantage: Works on unsorted arrays
+Disadvantage: Very slow for large data
+Example: Finding 5 in [3,1,4,1,5,9,2,6]
+Check 3 - not found
+Check 1 - not found
+Check 4 - not found
+Check 1 - not found
+Check 5 - FOUND!
+Linear search is simple but inefficient for large datasets.
+
+=== SORTING ALGORITHMS ===
+Sorting is arranging elements in order.
+Popular sorting algorithms: Quick Sort, Merge Sort, Bubble Sort
+Quick Sort: Average O(n log n), worst O(n²)
+Merge Sort: Always O(n log n), stable
+Bubble Sort: O(n²), simple but slow
+Counting Sort: O(n+k), linear time
+Sorting is fundamental to computer science.

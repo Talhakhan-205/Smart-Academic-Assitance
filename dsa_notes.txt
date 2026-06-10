@@ -1,0 +1,18 @@
+=== STACKS AND QUEUES ===
+Stack: Last In First Out (LIFO)
+Queue: First In First Out (FIFO)
+Stack operations: Push, Pop, Peek
+Queue operations: Enqueue, Dequeue, Peek
+Stacks used in: Function calls, undo functionality, browser history
+Queues used in: Job scheduling, print queues, breadth-first search
+Stack implementation: Array or Linked List
+Queue implementation: Array (circular) or Linked List
+
+=== LINKED LISTS ===
+Linked List: Chain of nodes with data and pointer
+Advantages: Dynamic size, easy insertion/deletion
+Disadvantages: No random access, extra memory for pointers
+Singly Linked List: Each node points to next node only
+Doubly Linked List: Each node points to next and previous
+Circular Linked List: Last node points back to first
+Time Complexity: Search O(n), Insert O(1) if position known
